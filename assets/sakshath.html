@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakshath Shetty - Resume</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: gray;
+        padding: 0;
+        line-height: 1.5;
+    }
+
+    .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 10mm auto;
+        background: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        display: flex;
+        overflow: hidden;
+        flex-wrap: nowrap;
+        page-break-after: always;
+    }
+
+    .sidebar {
+        width: 35%;
+        padding: 30px;
+        background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
+        color: white;
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-content {
+        width: 65%;
+        padding: 30px;
+        background: white;
+        flex-grow: 1;
+    }
+
+    .profile-section {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .profile-section h1 {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .profile-section .title {
+        font-size: 14px;
+        color: #a8d5ff;
+        font-weight: 400;
+    }
+
+    .section {
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+    }
+
+    .section-title {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        border-bottom: 2px solid rgba(255,255,255,0.3);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .main-content .section-title {
+        color: #1a365d;
+        border-bottom: 2px solid #1a365d;
+    }
+
+    .about-text, .project-description, .workshop-description, .cert-item, .education-details {
+        font-size: 12px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .contact-item, .skill-item span, .language-name, .interest-item {
+        font-size: 11px;
+    }
+
+    .skill-item strong {
+        font-size: 12px;
+    }
+
+    .language-bar {
+        width: 60%;
+        height: 6px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 3px;
+        overflow: hidden;
+    }
+
+    .language-fill {
+        height: 100%;
+        background: #4fc3f7;
+        border-radius: 3px;
+    }
+
+    .soft-skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .education-entry, .project, .workshop-entry {
+        margin-bottom: 15px;
+    }
+
+    .education-title, .project-title, .workshop-title, .cert-title {
+        font-weight: 700;
+        color: #1a365d;
+        margin-bottom: 4px;
+    }
+
+    .education-period, .project-meta, .workshop-meta {
+        font-size: 11px;
+        color: #666;
+        margin-bottom: 4px;
+    }
+
+    .interest-item {
+        margin-bottom: 6px;
+    }
+
+    @media print {
+        body {
+            background: white;
+        }
+        .page {
+            box-shadow: none;
+            margin: 0;
+            width: 210mm;
+            min-height: 297mm;
+            page-break-after: always;
+        }
+        .sidebar, .main-content {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="page">
+    <div class="sidebar">
+        <div class="profile-section">
+            <h1>Sakshath Shetty</h1>
+            <div class="title">BE in Computer Science Engineering</div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">About Me</div>
+            <div class="about-text">
+                Computer Science Engineering student at RNS Institute of Technology with a strong academic record (CGPA 8.50). Passionate about software development, data structures, and algorithms. Experienced in building web applications, embedded systems, and database management solutions. Completed certifications from NPTEL (IIT Madras & IIT Bombay) with Elite status in Computer Networking. Dedicated to continuous learning and applying emerging technologies to solve real-world problems.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Technical Skills</div>
+            <div class="skill-item"><strong>Languages:</strong> Python, C++, JavaScript, HTML5, CSS</div>
+            <div class="skill-item"><strong>Web Development:</strong> HTML, CSS, JavaScript</div>
+            <div class="skill-item"><strong>Databases:</strong> MySQL</div>
+            <div class="skill-item"><strong>Tools & Platforms:</strong> Git, GitHub, Arduino, Google Cloud</div>
+            <div class="skill-item"><strong>Core Concepts:</strong> Data Structures, OOP, Algorithms, Networking</div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Soft Skills</div>
+            <div class="soft-skills">
+                <div>Problem-Solving</div>
+                <div>Communication</div>
+                <div>Team Collaboration</div>
+                <div>Time Management</div>
+                <div>Adaptability</div>
+                <div>Attention to Detail</div>
+                <div>Critical Thinking</div>
+                <div>Creativity</div>
+                <div>Leadership</div>
+                <div>Conflict Resolution</div>
+                <div>Empathy</div>
+                <div>Organizational Skills</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="section">
+            <div class="section-title">Education</div>
+            <div class="education-entry">
+                <div class="education-period">2023 - Ongoing</div>
+                <div class="education-title">Bachelor of Engineering</div>
+                <div class="education-school">RNS Institute of Technology, Bengaluru</div>
+                <div class="education-details">Computer Science & Engineering | CGPA: 8.50 / 10</div>
+            </div>
+            <div class="education-entry">
+                <div class="education-period">2022 - 2023</div>
+                <div class="education-title">12th Grade</div>
+                <div class="education-school">Creative PU College, Karkala</div>
+                <div class="education-details">PUE Karnataka | Percentage: 95.6 / 100</div>
+            </div>
+            <div class="education-entry">
+                <div class="education-period">2020 - 2021</div>
+                <div class="education-title">10th Grade</div>
+                <div class="education-school">G M Vidyaniketan Public School, Brahmavara</div>
+                <div class="education-details">CBSE | Percentage: 76.40 / 100</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Projects</div>
+
+            <div class="project">
+                <div class="project-title">HealthCare Website</div>
+                <div class="project-meta">Mentor: Ms. Vidya Y | Team Size: 4</div>
+                <ul class="project-description">
+                    <li>Developed a non-interactive healthcare website using HTML and CSS to provide detailed service information and doctor profiles.</li>
+                    <li>Designed clean, responsive layouts for pages like Home, Services, Doctors, and Appointment Booking ensuring easy navigation.</li>
+                    <li>Integrated form-based appointment request system with validation for efficient scheduling.</li>
+                    <li>Focused on user accessibility and readability for patients seeking medical and educational information.</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <div class="project-title">Phonebook Application</div>
+                <div class="project-meta">Mentor: Ms. Soumya N G | Team Size: 3</div>
+                <ul class="project-description">
+                    <li>Developed a console-based phonebook application in C++ demonstrating Object-Oriented Programming concepts such as classes, encapsulation, and file handling.</li>
+                    <li>Implemented CRUD operations for adding, searching, updating, and deleting contacts with persistent storage using file I/O.</li>
+                    <li>Designed modular class structure with <code>Contact</code> and <code>Phonebook</code> classes ensuring scalability and maintainability.</li>
+                    <li>Provided an intuitive console menu for user interaction with real-time data updates.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="page">
+    <div class="sidebar">
+        <div class="section">
+            <div class="section-title">Interests</div>
+            <div class="interest-item">Artificial Intelligence and Machine Learning</div>
+            <div class="interest-item">Web Development</div>
+            <div class="interest-item">IoT and Embedded Systems</div>
+            <div class="interest-item">Database Management</div>
+            <div class="interest-item">Competitive Programming</div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Languages</div>
+            <div class="language-bar-container">
+                <div class="language-item"><span class="language-name">Kannada</span><div class="language-bar"><div class="language-fill" style="width:85%"></div></div></div>
+                <div class="language-item"><span class="language-name">English</span><div class="language-bar"><div class="language-fill" style="width:80%"></div></div></div>
+                <div class="language-item"><span class="language-name">Hindi</span><div class="language-bar"><div class="language-fill" style="width:75%"></div></div></div>
+                <div class="language-item"><span class="language-name">Tulu</span><div class="language-bar"><div class="language-fill" style="width:70%"></div></div></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Contact</div>
+            <div class="contact-item">sakshathshetty23cs@rnsit.ac.in</div>
+            <div class="contact-item">shettysakshath07@gmail.com</div>
+            <div class="contact-item">+91-7259415701</div>
+            <div class="contact-item">Udupi, Karnataka, India</div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="section">
+            <div class="project">
+                <div class="project-title">Automated Plant Watering System</div>
+                <div class="project-meta">Mentor: Dr. Devaraju B M | Team Size: 4</div>
+                <ul class="project-description">
+                    <li>Built an Arduino-based automated irrigation system integrating soil moisture, temperature, and humidity sensors.</li>
+                    <li>Implemented control logic to automatically activate the water pump based on real-time soil moisture readings.</li>
+                    <li>Displayed environmental parameters using a 16x2 LCD and managed hardware components via relay modules.</li>
+                    <li>Optimized system for low-cost, energy-efficient operation suitable for smart farming applications.</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <div class="project-title">Hostel Management System</div>
+                <div class="project-meta">Mentor: Mrs. Chethana H R | Team Size: 4</div>
+                <ul class="project-description">
+                    <li>Designed and implemented a web-based hostel data management system using PHP, HTML, CSS, and MySQL for student and room record management.</li>
+                    <li>Developed login and signup modules for both students and hostel managers with session-based authentication.</li>
+                    <li>Integrated MySQL database with relational schema for CRUD operations on student, room, and hostel data ensuring data integrity.</li>
+                    <li>Created responsive and user-friendly interfaces for registration, room allocation, fee tracking, and admin controls.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Certifications</div>
+            <div class="cert-item"><div class="cert-title">• Demystifying Networking - Elite Status</div>NPTEL - IIT Bombay | Jul-Aug 2025 | Score: 72%</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
